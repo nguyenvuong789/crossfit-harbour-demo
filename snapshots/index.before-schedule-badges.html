@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>CrossFit Harbour Da Nang</title>
+	<meta name="description" content="CrossFit Harbour Da Nang landing page prototype. CrossFit, personal training, open gym, schedule, reviews, and booking CTA.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="crossfit-harbour-landing/assets/css/landing.css">
+</head>
+<body class="cfh-body">
+	<a class="cfh-skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+	<header class="cfh-header" data-cfh-header>
+		<a class="cfh-brand" href="#hero" aria-label="CrossFit Harbour">
+			<img src="crossfit-harbour-landing/assets/images/logo.png" alt="CrossFit Harbour logo">
+			<span>
+				<strong>CrossFit</strong>
+				<b>Harbour</b>
+			</span>
+		</a>
+
+		<nav class="cfh-nav" aria-label="Primary navigation">
+			<a href="#about" data-i18n="nav_about">About</a>
+			<a href="#programs" data-i18n="nav_programs">Programs</a>
+			<a href="#schedule" data-i18n="nav_schedule">Schedule</a>
+			<a href="#contact" data-i18n="nav_contact">Contact</a>
+		</nav>
+
+		<div class="cfh-header__actions">
+			<nav class="cfh-lang" aria-label="Language switcher">
+				<button class="cfh-lang__item is-active" type="button" data-cfh-lang="en" aria-pressed="true">EN</button>
+				<span class="cfh-lang__divider" aria-hidden="true">|</span>
+				<button class="cfh-lang__item" type="button" data-cfh-lang="vi" aria-pressed="false">VI</button>
+			</nav>
+			<a class="cfh-btn cfh-btn--small cfh-btn--primary" href="https://crossfitharbour.as.me/schedule/49265179/" target="_blank" rel="noopener noreferrer" data-i18n="book">Book a class</a>
+		</div>
+	</header>
+
+	<main id="main">
+		<section id="hero" class="cfh-hero">
+			<div class="cfh-hero__image" style="background-image:url('crossfit-harbour-landing/assets/images/gym-facade.jpeg')"></div>
+			<div class="cfh-hero__shade"></div>
+			<div class="cfh-hero__content">
+				<p class="cfh-kicker" data-i18n="hero_kicker">Da Nang · Vietnam</p>
+				<h1><span data-i18n="hero_title_line1">The best hour</span><span data-i18n="hero_title_line2">of your day.</span></h1>
+				<p class="cfh-hero__copy" data-i18n="hero_copy">Coach-led CrossFit, personal training, and open gym access for locals, expats, and travelers who want to train hard by the beach.</p>
+				<div class="cfh-cta-row">
+					<a class="cfh-btn cfh-btn--primary" href="https://crossfitharbour.as.me/schedule/49265179/" target="_blank" rel="noopener noreferrer" data-i18n="book">Book a class</a>
+					<a class="cfh-btn cfh-btn--ghost" href="https://wa.me/84879637132" target="_blank" rel="noopener noreferrer" data-i18n="whatsapp">Chat WhatsApp</a>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="cfh-section cfh-section--light">
+			<div class="cfh-shell cfh-about">
+				<div>
+					<p class="cfh-kicker" data-i18n="about_kicker">About</p>
+					<h2 data-i18n="about_title">Built for people who show up.</h2>
+				</div>
+				<div class="cfh-about__body">
+					<p data-i18n="about_short">CrossFit Harbour was born in Da Nang in 2023 with a simple idea: serious training should still feel personal, welcoming, and built around real progress.</p>
+					<div class="cfh-more" data-cfh-more hidden>
+						<p data-i18n="about_more">The gym brings together locals, expats, and travelers through coach-led classes, personal training, and a community that makes consistency easier.</p>
+					</div>
+					<button class="cfh-link-button" type="button" data-cfh-more-toggle data-more="Read more" data-less="Show less" data-i18n="read_more">Read more</button>
+				</div>
+				<img class="cfh-about__image" src="crossfit-harbour-landing/assets/images/community.png" alt="CrossFit Harbour community training">
+			</div>
+		</section>
+
+		<section id="why" class="cfh-section cfh-section--dark">
+			<div class="cfh-shell">
+				<div class="cfh-section__head">
+					<p class="cfh-kicker" data-i18n="why_kicker">Why choose us</p>
+					<h2 data-i18n="why_title">More than a gym.</h2>
+				</div>
+				<div class="cfh-why-grid">
+					<article class="cfh-why-card">
+						<div class="cfh-icon-stencil" aria-hidden="true">
+							<svg viewBox="0 0 64 64" focusable="false"><path d="M14 39h8v-8h20v8h8V25h-8v8H22v-8h-8v14Zm7 13h22v-8H21v8ZM21 20h22v-8H21v8Z"/></svg>
+						</div>
+						<h3 data-i18n="why_coaching">Expert Coaching</h3>
+						<p data-i18n="why_coaching_copy">Every class is led, scaled, and corrected so you train hard without guessing.</p>
+					</article>
+					<article class="cfh-why-card">
+						<div class="cfh-icon-stencil" aria-hidden="true">
+							<svg viewBox="0 0 64 64" focusable="false"><path d="M8 42c8 0 8-5 16-5s8 5 16 5 8-5 16-5v8c-8 0-8 5-16 5s-8-5-16-5-8 5-16 5v-8Zm0-16c8 0 8-5 16-5s8 5 16 5 8-5 16-5v8c-8 0-8 5-16 5s-8-5-16-5-8 5-16 5v-8Z"/></svg>
+						</div>
+						<h3 data-i18n="why_ocean">Beachside Energy</h3>
+						<p data-i18n="why_ocean_copy">Train in Da Nang’s coastal rhythm, close to the expat and beach community.</p>
+					</article>
+					<article class="cfh-why-card">
+						<div class="cfh-icon-stencil" aria-hidden="true">
+							<svg viewBox="0 0 64 64" focusable="false"><path d="M20 28a10 10 0 1 1 0-20 10 10 0 0 1 0 20Zm24 0a10 10 0 1 1 0-20 10 10 0 0 1 0 20ZM4 54c1-12 7-20 16-20s15 8 16 20H4Zm24 0c1-10 6-17 16-17 9 0 15 7 16 17H28Z"/></svg>
+						</div>
+						<h3 data-i18n="why_community">Real Community</h3>
+						<p data-i18n="why_community_copy">Locals, expats, and travelers train together, cheer together, and keep showing up.</p>
+					</article>
+					<article class="cfh-why-card">
+						<div class="cfh-icon-stencil" aria-hidden="true">
+							<svg viewBox="0 0 64 64" focusable="false"><path d="M10 52h44v-8H10v8Zm6-14h8V18h-8v20Zm12 0h8V10h-8v28Zm12 0h8V24h-8v14Z"/></svg>
+						</div>
+						<h3 data-i18n="why_results">Proven Results</h3>
+						<p data-i18n="why_results_copy">Better strength, posture, energy, and confidence through consistent coaching.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="programs" class="cfh-section cfh-section--dark">
+			<div class="cfh-shell">
+				<div class="cfh-section__head">
+					<p class="cfh-kicker" data-i18n="programs_kicker">Programs</p>
+					<h2 data-i18n="programs_title">Pick your way in.</h2>
+				</div>
+				<div class="cfh-card-grid cfh-card-grid--three">
+					<article class="cfh-program-card">
+						<img src="crossfit-harbour-landing/assets/images/crossfit-action.png" alt="">
+						<div>
+							<h3 data-i18n="program_crossfit">CrossFit</h3>
+							<p data-i18n="program_crossfit_copy">Coach-led 60-minute classes built for every level. Train hard, move well, and scale every workout safely.</p>
+							<a class="cfh-card-link" href="https://crossfitharbour.as.me/schedule/49265179/appointment/49879222/calendar/8640661" target="_blank" rel="noopener noreferrer" data-i18n="book_crossfit">Book CrossFit</a>
+						</div>
+					</article>
+					<article class="cfh-program-card">
+						<img src="crossfit-harbour-landing/assets/images/rower.png" alt="">
+						<div>
+							<h3 data-i18n="program_pt">Personal Training</h3>
+							<p data-i18n="program_pt_copy">One-on-one coaching for specific goals, better technique, and faster progress with a plan that fits your schedule.</p>
+							<a class="cfh-card-link cfh-card-link--ghost" href="https://crossfitharbour.as.me/schedule/49265179/" target="_blank" rel="noopener noreferrer" data-i18n="view_booking">View booking</a>
+						</div>
+					</article>
+					<article class="cfh-program-card">
+						<img src="crossfit-harbour-landing/assets/images/rings.png" alt="">
+						<div>
+							<h3 data-i18n="program_open">Open Gym</h3>
+							<p data-i18n="program_open_copy">Train your own program outside class hours in a serious, well-equipped CrossFit space.</p>
+							<a class="cfh-card-link cfh-card-link--ghost" href="https://crossfitharbour.as.me/schedule/49265179/" target="_blank" rel="noopener noreferrer" data-i18n="view_booking">View booking</a>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="team" class="cfh-section cfh-section--light">
+			<div class="cfh-shell">
+				<div class="cfh-section__head">
+					<p class="cfh-kicker" data-i18n="team_kicker">Team</p>
+					<h2 data-i18n="team_title">One owner. Five coaches. One room.</h2>
+					<p data-i18n="team_copy">A coaching team built around real attention, clear standards, and community energy.</p>
+				</div>
+				<div class="cfh-card-grid cfh-team-grid">
+					<article class="cfh-team-card cfh-team-card--featured">
+						<img class="cfh-team-card__photo" src="crossfit-harbour-landing/assets/images/owner-demo.jpg" alt="Pete Tran">
+						<div class="cfh-team-card__mark">OWN</div>
+						<h3>Pete Tran</h3>
+						<p class="cfh-team-card__role" data-i18n="owner_role">Owner · CrossFit L1</p>
+						<p data-i18n="pete_bio">Over ten years across powerlifting, functional fitness, and Olympic weightlifting.</p>
+					</article>
+					<article class="cfh-team-card">
+						<img class="cfh-team-card__photo" src="crossfit-harbour-landing/assets/images/coach-demo-1.jpg" alt="Harbour Coach 01">
+						<div class="cfh-team-card__mark">CFH</div>
+						<h3 data-i18n="coach_01">Harbour Coach 01</h3>
+						<p class="cfh-team-card__role" data-i18n="coach_role">Coach</p>
+						<p data-i18n="coach_01_bio">Strength-focused coach who helps athletes move cleaner, lift with confidence, and build repeatable technique.</p>
+					</article>
+					<article class="cfh-team-card">
+						<img class="cfh-team-card__photo" src="crossfit-harbour-landing/assets/images/coach-demo-2.jpg" alt="Harbour Coach 02">
+						<div class="cfh-team-card__mark">CFH</div>
+						<h3 data-i18n="coach_02">Harbour Coach 02</h3>
+						<p class="cfh-team-card__role" data-i18n="coach_role">Coach</p>
+						<p data-i18n="coach_02_bio">Class coach with a sharp eye for scaling workouts so beginners and experienced athletes can train side by side.</p>
+					</article>
+					<article class="cfh-team-card">
+						<img class="cfh-team-card__photo" src="crossfit-harbour-landing/assets/images/coach-demo-3.jpg" alt="Harbour Coach 03">
+						<div class="cfh-team-card__mark">CFH</div>
+						<h3 data-i18n="coach_03">Harbour Coach 03</h3>
+						<p class="cfh-team-card__role" data-i18n="coach_role">Coach</p>
+						<p data-i18n="coach_03_bio">Technique-first coach who keeps movement standards clear, sessions focused, and progress measurable.</p>
+					</article>
+					<article class="cfh-team-card">
+						<img class="cfh-team-card__photo" src="crossfit-harbour-landing/assets/images/coach-demo-4.jpg" alt="Harbour Coach 04">
+						<div class="cfh-team-card__mark">CFH</div>
+						<h3 data-i18n="coach_04">Harbour Coach 04</h3>
+						<p class="cfh-team-card__role" data-i18n="coach_role">Coach</p>
+						<p data-i18n="coach_04_bio">Supportive coach for members rebuilding consistency, improving conditioning, and getting comfortable in class.</p>
+					</article>
+					<article class="cfh-team-card">
+						<img class="cfh-team-card__photo" src="crossfit-harbour-landing/assets/images/coach-demo-5.jpg" alt="Harbour Coach 05">
+						<div class="cfh-team-card__mark">CFH</div>
+						<h3 data-i18n="coach_05">Harbour Coach 05</h3>
+						<p class="cfh-team-card__role" data-i18n="coach_role">Coach</p>
+						<p data-i18n="coach_05_bio">High-energy coach who brings strong class flow, clear cues, and a community-first training atmosphere.</p>
+					</article>
+					<article class="cfh-team-card is-soon">
+						<div class="cfh-team-card__mark">SOON</div>
+						<h3 data-i18n="soon_title">New Coach Unlocking Soon</h3>
+						<p class="cfh-team-card__role" data-i18n="soon_role">Team profile pending</p>
+						<p data-i18n="soon_bio">A deliberate placeholder until the gym confirms the next coach profile.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="schedule" class="cfh-section cfh-section--dark">
+			<div class="cfh-shell">
+				<div class="cfh-section__head">
+					<p class="cfh-kicker" data-i18n="schedule_kicker">Schedule</p>
+					<h2 data-i18n="schedule_title">CrossFit class schedule.</h2>
+					<p data-i18n="schedule_note">Sample CrossFit class times from the booking calendar. Live spots and exact dates are shown on the booking page.</p>
+					<p class="cfh-schedule-meta" data-i18n="schedule_tz">Time zone: Hanoi (GMT+07:00)</p>
+					<div class="cfh-schedule-actions">
+						<a class="cfh-btn cfh-btn--primary" href="https://crossfitharbour.as.me/schedule/49265179/appointment/49879222/calendar/8640661" target="_blank" rel="noopener noreferrer" data-i18n="book_crossfit">Book CrossFit</a>
+						<a class="cfh-btn cfh-btn--ghost" href="https://crossfitharbour.as.me/schedule/49265179/" target="_blank" rel="noopener noreferrer" data-i18n="view_all_appointments">View all appointments</a>
+					</div>
+				</div>
+
+				<div class="cfh-schedule-table" aria-label="Class schedule table">
+					<div class="cfh-schedule-day">
+						<h3 data-i18n="monday">Monday</h3>
+						<div class="cfh-time-row"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+					</div>
+					<div class="cfh-schedule-day">
+						<h3 data-i18n="tuesday">Tuesday</h3>
+						<div class="cfh-time-row"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+					</div>
+					<div class="cfh-schedule-day">
+						<h3 data-i18n="wednesday">Wednesday</h3>
+						<div class="cfh-time-row"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+					</div>
+					<div class="cfh-schedule-day">
+						<h3 data-i18n="thursday">Thursday</h3>
+						<div class="cfh-time-row"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+					</div>
+					<div class="cfh-schedule-day">
+						<h3 data-i18n="friday">Friday</h3>
+						<div class="cfh-time-row"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+						<div class="cfh-time-row"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+					</div>
+					<div class="cfh-schedule-day">
+						<h3 data-i18n="saturday">Saturday</h3>
+						<div class="cfh-time-row"><strong>9:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div>
+					</div>
+				</div>
+
+				<div class="cfh-schedule-accordion">
+					<details class="cfh-day-accordion" data-day="1"><summary data-i18n="monday">Monday</summary><div class="cfh-day-accordion__panel"><div class="cfh-mobile-time"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div></div></details>
+					<details class="cfh-day-accordion" data-day="2"><summary data-i18n="tuesday">Tuesday</summary><div class="cfh-day-accordion__panel"><div class="cfh-mobile-time"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div></div></details>
+					<details class="cfh-day-accordion" data-day="3"><summary data-i18n="wednesday">Wednesday</summary><div class="cfh-day-accordion__panel"><div class="cfh-mobile-time"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div></div></details>
+					<details class="cfh-day-accordion" data-day="4"><summary data-i18n="thursday">Thursday</summary><div class="cfh-day-accordion__panel"><div class="cfh-mobile-time"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>6:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div></div></details>
+					<details class="cfh-day-accordion" data-day="5"><summary data-i18n="friday">Friday</summary><div class="cfh-day-accordion__panel"><div class="cfh-mobile-time"><strong>6:00 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>8:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>9:30 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div><div class="cfh-mobile-time"><strong>5:30 PM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div></div></details>
+					<details class="cfh-day-accordion" data-day="6"><summary data-i18n="saturday">Saturday</summary><div class="cfh-day-accordion__panel"><div class="cfh-mobile-time"><strong>9:15 AM</strong><span>CrossFit</span><small data-i18n="spots_live">Live spots on booking page</small></div></div></details>
+				</div>
+			</div>
+		</section>
+
+		<section id="community" class="cfh-section cfh-section--dark cfh-community-section">
+			<div class="cfh-shell">
+				<div class="cfh-section__head">
+					<p class="cfh-kicker" data-i18n="community_kicker">Our community</p>
+					<h2 data-i18n="community_title">Life at the box.</h2>
+				</div>
+				<div class="cfh-bento" aria-label="CrossFit Harbour community gallery">
+					<article class="cfh-bento__tile cfh-bento__tile--wide" style="background-image:url('crossfit-harbour-landing/assets/images/community.png')">
+						<span data-i18n="community_lift">Lift together</span>
+					</article>
+					<article class="cfh-bento__text">
+						<p class="cfh-kicker" data-i18n="community_text_kicker">The box</p>
+						<h3 data-i18n="community_text_title">A place where hard work feels shared.</h3>
+						<p data-i18n="community_text_copy">You come for the workout. You stay because the room knows your effort.</p>
+					</article>
+					<article class="cfh-bento__tile cfh-bento__tile--tall" style="background-image:url('crossfit-harbour-landing/assets/images/crossfit-action.png')">
+						<span data-i18n="community_sweat">Earn the sweat</span>
+					</article>
+					<article class="cfh-bento__tile" style="background-image:url('crossfit-harbour-landing/assets/images/rower.png')">
+						<span data-i18n="community_engine">Build the engine</span>
+					</article>
+					<article class="cfh-bento__tile" style="background-image:url('crossfit-harbour-landing/assets/images/rings.png')">
+						<span data-i18n="community_skill">Chase the skill</span>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="reviews" class="cfh-section cfh-section--light">
+			<div class="cfh-shell">
+				<div class="cfh-section__head">
+					<p class="cfh-kicker" data-i18n="reviews_kicker">Reviews</p>
+					<h2 data-i18n="reviews_title">Real people. Real results.</h2>
+				</div>
+				<div class="cfh-testimonials" aria-label="Member reviews">
+					<figure class="cfh-testimonial"><span aria-hidden="true">"</span><blockquote data-i18n="review_paul">Pete and Megan run a fantastic CrossFit gym with a personal touch. After two months I felt stronger, better aligned, and more energized.</blockquote><figcaption>Paul Litvinenko</figcaption></figure>
+					<figure class="cfh-testimonial"><span aria-hidden="true">"</span><blockquote data-i18n="review_chris">A welcoming atmosphere, structured workouts, and everything you need for serious training with a strong sense of community.</blockquote><figcaption>Chris Uzhca</figcaption></figure>
+					<figure class="cfh-testimonial"><span aria-hidden="true">"</span><blockquote data-i18n="review_maya">We dropped in for two classes and felt immediately welcome. Clear coaching, great workouts, and real camaraderie.</blockquote><figcaption>Maya Walsh</figcaption></figure>
+				</div>
+			</div>
+		</section>
+
+		<section id="signup" class="cfh-signup">
+			<div class="cfh-shell cfh-signup__inner">
+				<div>
+					<p class="cfh-kicker" data-i18n="signup_kicker">Sign up now</p>
+					<h2 data-i18n="signup_title">Book the next class before you talk yourself out of it.</h2>
+				</div>
+				<div class="cfh-cta-row">
+					<a class="cfh-btn cfh-btn--primary" href="https://crossfitharbour.as.me/schedule/49265179/" target="_blank" rel="noopener noreferrer" data-i18n="book">Book a class</a>
+					<a class="cfh-btn cfh-btn--ghost cfh-btn--ghost-light" href="https://wa.me/84879637132" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+				</div>
+			</div>
+		</section>
+
+		<footer id="contact" class="cfh-footer">
+			<div class="cfh-shell cfh-footer__grid">
+				<div>
+					<img src="crossfit-harbour-landing/assets/images/logo.png" alt="CrossFit Harbour logo">
+					<p data-i18n="footer_tag">Personal Training · Group Classes · Open Gym</p>
+				</div>
+				<div>
+					<h2 data-i18n="contact_title">Contact us</h2>
+					<ul class="cfh-contact-list">
+						<li><a href="https://wa.me/84879637132" target="_blank" rel="noopener noreferrer">WhatsApp: +84 879 637 132</a></li>
+						<li><a href="mailto:info@crossfitharbour.com">info@crossfitharbour.com</a></li>
+						<li><a href="https://www.instagram.com/crossfitharbour/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://www.facebook.com/crossfitharbour" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+						<li><a href="https://maps.app.goo.gl/VNSh9wJPsATaLPGq7" target="_blank" rel="noopener noreferrer">23 Tran Bach Dang, Phuoc My, Ngu Hanh Son, Da Nang 50000</a></li>
+					</ul>
+				</div>
+			</div>
+		</footer>
+	</main>
+
+	<div class="cfh-mobile-cta" data-cfh-mobile-cta aria-label="Booking actions">
+		<a class="cfh-mobile-cta__book" href="https://crossfitharbour.as.me/schedule/49265179/" target="_blank" rel="noopener noreferrer" data-i18n="book">Book a class</a>
+		<a class="cfh-mobile-cta__wa" href="https://wa.me/84879637132" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+	</div>
+
+	<script>
+		window.CFH_TRANSLATIONS = {
+			en: {
+				skip: "Skip to content",
+				nav_about: "About",
+				nav_programs: "Programs",
+				nav_schedule: "Schedule",
+				nav_contact: "Contact",
+				book: "Book a class",
+				book_crossfit: "Book CrossFit",
+				view_booking: "View booking",
+				view_all_appointments: "View all appointments",
+				whatsapp: "Chat WhatsApp",
+				hero_kicker: "Da Nang · Vietnam",
+				hero_title_line1: "The best hour",
+				hero_title_line2: "of your day.",
+				hero_copy: "Coach-led CrossFit, personal training, and open gym access for locals, expats, and travelers who want to train hard by the beach.",
+				about_kicker: "About",
+				about_title: "Built for people who show up.",
+				about_short: "CrossFit Harbour was born in Da Nang in 2023 with a simple idea: serious training should still feel personal, welcoming, and built around real progress.",
+				about_more: "The gym brings together locals, expats, and travelers through coach-led classes, personal training, and a community that makes consistency easier.",
+				read_more: "Read more",
+				show_less: "Show less",
+				why_kicker: "Why choose us",
+				why_title: "More than a gym.",
+				why_coaching: "Expert Coaching",
+				why_coaching_copy: "Every class is led, scaled, and corrected so you train hard without guessing.",
+				why_ocean: "Beachside Energy",
+				why_ocean_copy: "Train in Da Nang’s coastal rhythm, close to the expat and beach community.",
+				why_community: "Real Community",
+				why_community_copy: "Locals, expats, and travelers train together, cheer together, and keep showing up.",
+				why_results: "Proven Results",
+				why_results_copy: "Better strength, posture, energy, and confidence through consistent coaching.",
+				programs_kicker: "Programs",
+				programs_title: "Pick your way in.",
+				program_crossfit: "CrossFit",
+				program_crossfit_copy: "Coach-led 60-minute classes built for every level. Train hard, move well, and scale every workout safely.",
+				program_pt: "Personal Training",
+				program_pt_copy: "One-on-one coaching for specific goals, better technique, and faster progress with a plan that fits your schedule.",
+				program_open: "Open Gym",
+				program_open_copy: "Train your own program outside class hours in a serious, well-equipped CrossFit space.",
+				team_kicker: "Team",
+				team_title: "One owner. Five coaches. One room.",
+				team_copy: "A coaching team built around real attention, clear standards, and community energy.",
+				owner_badge: "Owner / Founder",
+				owner_role: "Owner · CrossFit L1",
+				pete_bio: "Over ten years across powerlifting, functional fitness, and Olympic weightlifting.",
+				coach_role: "Coach",
+				coach_01: "Harbour Coach 01",
+				coach_02: "Harbour Coach 02",
+				coach_03: "Harbour Coach 03",
+				coach_04: "Harbour Coach 04",
+				coach_05: "Harbour Coach 05",
+				coach_01_bio: "Strength-focused coach who helps athletes move cleaner, lift with confidence, and build repeatable technique.",
+				coach_02_bio: "Class coach with a sharp eye for scaling workouts so beginners and experienced athletes can train side by side.",
+				coach_03_bio: "Technique-first coach who keeps movement standards clear, sessions focused, and progress measurable.",
+				coach_04_bio: "Supportive coach for members rebuilding consistency, improving conditioning, and getting comfortable in class.",
+				coach_05_bio: "High-energy coach who brings strong class flow, clear cues, and a community-first training atmosphere.",
+				soon_title: "New Coach Unlocking Soon",
+				soon_role: "Team profile pending",
+				soon_bio: "A deliberate placeholder until the gym confirms the next coach profile.",
+				schedule_kicker: "Schedule",
+				schedule_title: "CrossFit class schedule.",
+				schedule_note: "Sample CrossFit class times from the booking calendar. Live spots and exact dates are shown on the booking page.",
+				schedule_tz: "Time zone: Hanoi (GMT+07:00)",
+				spots_live: "Live spots on booking page",
+				community_kicker: "Our community",
+				community_title: "Life at the box.",
+				community_lift: "Lift together",
+				community_text_kicker: "The box",
+				community_text_title: "A place where hard work feels shared.",
+				community_text_copy: "You come for the workout. You stay because the room knows your effort.",
+				community_sweat: "Earn the sweat",
+				community_engine: "Build the engine",
+				community_skill: "Chase the skill",
+				monday: "Monday",
+				tuesday: "Tuesday",
+				wednesday: "Wednesday",
+				thursday: "Thursday",
+				friday: "Friday",
+				saturday: "Saturday",
+				reviews_kicker: "Reviews",
+				reviews_title: "Real people. Real results.",
+				review_paul: "Pete and Megan run a fantastic CrossFit gym with a personal touch. After two months I felt stronger, better aligned, and more energized.",
+				review_chris: "A welcoming atmosphere, structured workouts, and everything you need for serious training with a strong sense of community.",
+				review_maya: "We dropped in for two classes and felt immediately welcome. Clear coaching, great workouts, and real camaraderie.",
+				signup_kicker: "Sign up now",
+				signup_title: "Book the next class before you talk yourself out of it.",
+				footer_tag: "Personal Training · Group Classes · Open Gym",
+				contact_title: "Contact us"
+			},
+			vi: {
+				skip: "Bỏ qua điều hướng",
+				nav_about: "Giới thiệu",
+				nav_programs: "Chương trình",
+				nav_schedule: "Lịch tập",
+				nav_contact: "Liên hệ",
+				book: "Đặt lịch tập",
+				book_crossfit: "Đặt lớp CrossFit",
+				view_booking: "Xem lịch đặt chỗ",
+				view_all_appointments: "Xem tất cả lịch hẹn",
+				whatsapp: "Nhắn WhatsApp",
+				hero_kicker: "Đà Nẵng · Việt Nam",
+				hero_title_line1: "Giờ tập đáng giá",
+				hero_title_line2: "nhất trong ngày.",
+				hero_copy: "CrossFit có coach hướng dẫn, huấn luyện cá nhân và open gym cho người địa phương, expat và khách du lịch muốn tập nghiêm túc gần biển.",
+				about_kicker: "Giới thiệu",
+				about_title: "Dành cho những người thật sự bước vào tập.",
+				about_short: "CrossFit Harbour ra đời tại Đà Nẵng năm 2023 với một ý tưởng đơn giản: tập luyện nghiêm túc vẫn phải cá nhân, thân thiện và hướng đến tiến bộ thật.",
+				about_more: "Gym kết nối người địa phương, expat và khách du lịch qua các lớp có coach hướng dẫn, huấn luyện cá nhân và một cộng đồng giúp việc duy trì tập luyện dễ hơn.",
+				read_more: "Đọc thêm",
+				show_less: "Thu gọn",
+				why_kicker: "Vì sao chọn chúng tôi",
+				why_title: "Không chỉ là một phòng gym.",
+				why_coaching: "Coach chuyên môn",
+				why_coaching_copy: "Mỗi lớp đều có hướng dẫn, điều chỉnh bài và sửa kỹ thuật để bạn tập mạnh mà không phải đoán.",
+				why_ocean: "Năng lượng gần biển",
+				why_ocean_copy: "Tập trong nhịp sống ven biển Đà Nẵng, gần cộng đồng expat và khu biển.",
+				why_community: "Cộng đồng thật",
+				why_community_copy: "Người địa phương, expat và khách du lịch cùng tập, cùng cổ vũ và cùng quay lại.",
+				why_results: "Kết quả rõ ràng",
+				why_results_copy: "Sức mạnh, tư thế, năng lượng và sự tự tin tốt hơn nhờ coaching đều đặn.",
+				programs_kicker: "Chương trình",
+				programs_title: "Chọn cách bạn bắt đầu.",
+				program_crossfit: "CrossFit",
+				program_crossfit_copy: "Lớp 60 phút có coach hướng dẫn, phù hợp mọi trình độ. Tập mạnh, di chuyển đúng và điều chỉnh bài theo khả năng.",
+				program_pt: "Huấn luyện cá nhân",
+				program_pt_copy: "Huấn luyện 1-1 theo mục tiêu riêng, cải thiện kỹ thuật và tiến bộ nhanh hơn với lịch tập linh hoạt.",
+				program_open: "Open Gym",
+				program_open_copy: "Tự tập giáo án riêng ngoài giờ lớp trong không gian CrossFit đầy đủ dụng cụ và đúng chất.",
+				team_kicker: "Đội ngũ",
+				team_title: "Một owner. Năm coach. Một phòng tập.",
+				team_copy: "Một đội coach xoay quanh sự quan tâm thật, tiêu chuẩn rõ ràng và năng lượng cộng đồng.",
+				owner_badge: "Owner / Founder",
+				owner_role: "Owner · CrossFit L1",
+				pete_bio: "Hơn 10 năm kinh nghiệm powerlifting, functional fitness và Olympic weightlifting.",
+				coach_role: "Coach",
+				coach_01: "Harbour Coach 01",
+				coach_02: "Harbour Coach 02",
+				coach_03: "Harbour Coach 03",
+				coach_04: "Harbour Coach 04",
+				coach_05: "Harbour Coach 05",
+				coach_01_bio: "Coach thiên về sức mạnh, giúp học viên di chuyển gọn hơn, nâng tạ tự tin hơn và xây kỹ thuật lặp lại ổn định.",
+				coach_02_bio: "Coach lớp nhóm có mắt nhìn tốt trong việc scale bài để người mới và người tập lâu năm cùng tập hiệu quả.",
+				coach_03_bio: "Coach ưu tiên kỹ thuật, giữ tiêu chuẩn động tác rõ ràng, buổi tập tập trung và tiến bộ đo được.",
+				coach_04_bio: "Coach hỗ trợ hội viên xây lại sự đều đặn, cải thiện thể lực và tự tin hơn trong lớp.",
+				coach_05_bio: "Coach nhiều năng lượng, giữ nhịp lớp tốt, cue rõ và tạo không khí tập luyện gắn kết.",
+				soon_title: "Coach mới sắp ra mắt",
+				soon_role: "Đang cập nhật hồ sơ",
+				soon_bio: "Placeholder có chủ đích cho đến khi gym xác nhận hồ sơ coach tiếp theo.",
+				schedule_kicker: "Lịch tập",
+				schedule_title: "Lịch lớp CrossFit.",
+				schedule_note: "Ví dụ giờ lớp CrossFit từ lịch đặt chỗ. Số chỗ trống và ngày chính xác xem trên trang booking.",
+				schedule_tz: "Múi giờ: Hà Nội (GMT+07:00)",
+				spots_live: "Xem số chỗ trống trên trang booking",
+				community_kicker: "Cộng đồng",
+				community_title: "Một ngày ở box.",
+				community_lift: "Cùng nâng tạ",
+				community_text_kicker: "The box",
+				community_text_title: "Nơi nỗ lực nặng nhọc trở thành chuyện chung.",
+				community_text_copy: "Bạn đến vì buổi tập. Bạn ở lại vì cả phòng hiểu nỗ lực của bạn.",
+				community_sweat: "Đổ mồ hôi xứng đáng",
+				community_engine: "Xây nền thể lực",
+				community_skill: "Chinh phục kỹ năng",
+				monday: "Thứ 2",
+				tuesday: "Thứ 3",
+				wednesday: "Thứ 4",
+				thursday: "Thứ 5",
+				friday: "Thứ 6",
+				saturday: "Thứ 7",
+				reviews_kicker: "Đánh giá",
+				reviews_title: "Người thật. Kết quả thật.",
+				review_paul: "Pete và Megan vận hành một phòng CrossFit rất có tâm. Sau hai tháng, tôi thấy khỏe hơn, tư thế tốt hơn và nhiều năng lượng hơn.",
+				review_chris: "Không khí thân thiện, bài tập có cấu trúc, đủ dụng cụ để tập nghiêm túc và cộng đồng rất gắn kết.",
+				review_maya: "Chúng tôi drop-in hai buổi và được chào đón rất nhiệt tình. Coach hướng dẫn rõ, bài tập tốt và tinh thần cộng đồng rất thật.",
+				signup_kicker: "Đăng ký ngay",
+				signup_title: "Đặt buổi tập tiếp theo trước khi bạn tự trì hoãn.",
+				footer_tag: "Huấn luyện cá nhân · Lớp nhóm · Open Gym",
+				contact_title: "Liên hệ"
+			}
+		};
+	</script>
+	<script src="crossfit-harbour-landing/assets/js/landing.js"></script>
+</body>
+</html>
