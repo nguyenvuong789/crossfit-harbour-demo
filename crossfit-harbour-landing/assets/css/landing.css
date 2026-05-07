@@ -1188,6 +1188,20 @@ a.cfh-mobile-time:focus-visible {
 	text-align: center;
 }
 
+.cfh-footer__credit {
+	margin-top: 8px !important;
+}
+
+.cfh-footer__credit a {
+	color: var(--cfh-cyan);
+	font-weight: 700;
+}
+
+.cfh-footer__credit a:hover,
+.cfh-footer__credit a:focus-visible {
+	color: var(--cfh-white);
+}
+
 .cfh-mobile-cta {
 	position: fixed;
 	left: 10px;
